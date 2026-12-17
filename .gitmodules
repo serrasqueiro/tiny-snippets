@@ -451,3 +451,6 @@
 [submodule "snippets/groove-plays"]
 	path = snippets/groove-plays
 	url = git@gist.github.com:3e0701323dfe95544f3561edfa3465b6.git
+[submodule "snippets/taca-Portugal"]
+	path = snippets/taca-Portugal
+	url = git@gist.github.com:4cfbd5cefdd7a7fff89efb915f405858.git

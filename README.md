@@ -323,3 +323,5 @@ Here are the list of historical adds.
    + `git submodule add git@gist.github.com:96b2acc82861e4dd65f5afd9243477fb.git snippets/comparando`
 1. [snippets/groove-plays](https://gist.github.com/serrasqueiro/3e0701323dfe95544f3561edfa3465b6),
    + `git submodule add git@gist.github.com:3e0701323dfe95544f3561edfa3465b6.git snippets/groove-plays`
+1. [snippets/taca-Portugal](https://gist.github.com/serrasqueiro/4cfbd5cefdd7a7fff89efb915f405858),
+   + `git submodule add git@gist.github.com:4cfbd5cefdd7a7fff89efb915f405858.git snippets/taca-Portugal`
