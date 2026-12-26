@@ -454,3 +454,6 @@
 [submodule "snippets/taca-Portugal"]
 	path = snippets/taca-Portugal
 	url = git@gist.github.com:4cfbd5cefdd7a7fff89efb915f405858.git
+[submodule "snippets/youtube-misc"]
+	path = snippets/youtube-misc
+	url = git@gist.github.com:6d421c1bb6b7ef1e1c98e00ee8677fb3.git

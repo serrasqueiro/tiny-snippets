@@ -325,3 +325,15 @@ Here are the list of historical adds.
    + `git submodule add git@gist.github.com:3e0701323dfe95544f3561edfa3465b6.git snippets/groove-plays`
 1. [snippets/taca-Portugal](https://gist.github.com/serrasqueiro/4cfbd5cefdd7a7fff89efb915f405858),
    + `git submodule add git@gist.github.com:4cfbd5cefdd7a7fff89efb915f405858.git snippets/taca-Portugal`
+1. [src/etc/piban](https://www.github.com/serrasqueiro/piban),
+   + `git submodule add ../piban src/etc/piban`
+1. [snippets/eredes](https://www.github.com/serrasqueiro/eredes),
+   + `git submodule add ../eredes snippets/eredes`
+1. [snippets/olhaogelado](https://www.github.com/serrasqueiro/olhaogelado),
+   + `git submodule add ../olhaogelado snippets/olhaogelado`
+1. [snippets/vias-principais](https://www.github.com/serrasqueiro/viasprincipais),
+   + `git submodule add ../viasprincipais snippets/vias-principais`
+1. [snippets/WEBP2JPG](https://www.github.com/serrasqueiro/WEBP2JPG),
+   + `git submodule add ../WEBP2JPG snippets/WEBP2JPG`
+1. [snippets/youtube-misc](https://gist.github.com/serrasqueiro/6d421c1bb6b7ef1e1c98e00ee8677fb3),
+   + `git submodule add git@gist.github.com:6d421c1bb6b7ef1e1c98e00ee8677fb3.git snippets/youtube-misc`
