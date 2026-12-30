@@ -226,6 +226,7 @@
 [submodule "src/etc/piban"]
 	path = src/etc/piban
 	url = ../piban
+	update = none
 [submodule "snippets/condos"]
 	path = snippets/condos
 	url = git@gist.github.com:adee27ec209e97b6cf6b82eec6603e6c.git
@@ -397,9 +398,6 @@
 [submodule "snippets/windows-tail"]
 	path = snippets/windows-tail
 	url = git@gist.github.com:da5fbad7916863a78b75f6a7023bc779.git
-[submodule "snippets/virtualbox-disks"]
-	path = snippets/virtualbox-disks
-	url = git@gist.github.com:59bcae507f55602070fe9b3746710598.git
 [submodule "snippets/elegant-clock"]
 	path = snippets/elegant-clock
 	url = git@gist.github.com:88d6576dc3860b19a39854e96b875ecc.git
