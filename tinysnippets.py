@@ -22,7 +22,16 @@ EXCLUDE_COMPLAIN_ON = (
     "snippets/links",
     "debmin",
     "serrasqueiro/jogaemcasa",
+    "src/etc/piban",
 )
+
+GIT_SUFF_SUPPRESS = {
+    "piban": "Package for IBANs",	# Optional
+    "eredes": "e-redes readings",
+    "olhaogelado": "posteres de gelados",
+    "viasprincipais": "cenas do NF",
+    "WEBP2JPG": "cenas Net",
+}
 
 
 def main():
@@ -58,7 +67,7 @@ Here are the list of historical adds.
         # Appending README.md file
         if news:
             print("#	New lines at {}: {}".format(IO_FILE, news.count('\n')))
-        did = append_data(news)
+        append_data(news)
     else:
         print(astr)
     return 0
@@ -132,11 +141,14 @@ def hashes_there(fname:str="", debug=0):
     for idx, line in enumerate(lines, 1):
         t_flag = magic_str not in line and alt_str not in line
         if debug > 0:
-            print(f"::: Line {idx}, t_flag={t_flag}: {line if line else '--'}", end="\n\n" if t_flag else "\n")
+            print(
+                f"::: Line {idx}, t_flag={t_flag}: {line if line else '--'}",
+                end="\n\n" if t_flag else "\n",
+            )
         if t_flag:
             last = line
             if debug > 0:
-                print(f"::: New hash:", " add ../" in line, line, end="\n\n")
+                print("::: New hash:", " add ../" in line, line, end="\n\n")
             if " add ../" in line:
                 s_hash = line.split(" add ", maxsplit=1)[1].split(" ", maxsplit=1)[0]
                 new_hash(s_hash, "N1", hashes)
@@ -161,8 +173,12 @@ def hashes_there(fname:str="", debug=0):
 def new_hash(astr, kind, hashes):
     assert astr, "new_hash()"
     assert isinstance(kind, str) and kind, "N1|N2"
+    suffix = astr.split('/')[-1]
     if kind == "N1":
-        assert astr.endswith(".git"), astr
+        if suffix in GIT_SUFF_SUPPRESS:
+            pass
+        else:
+            assert astr.endswith(".git"), f"N1: astr={astr}, suffix={repr(suffix)}"
     elif kind == "N2":
         assert astr.startswith("git@gist.github.com:"), astr
         assert astr.endswith(".git"), astr
