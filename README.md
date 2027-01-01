@@ -335,3 +335,5 @@ Here are the list of historical adds.
    + `git submodule add ../WEBP2JPG snippets/WEBP2JPG`
 1. [snippets/youtube-misc](https://gist.github.com/serrasqueiro/6d421c1bb6b7ef1e1c98e00ee8677fb3),
    + `git submodule add git@gist.github.com:6d421c1bb6b7ef1e1c98e00ee8677fb3.git snippets/youtube-misc`
+1. [snippets/permutations](https://gist.github.com/serrasqueiro/f44dfc41cf54cb30ace23f9157a2a25c),
+   + `git submodule add git@gist.github.com:f44dfc41cf54cb30ace23f9157a2a25c.git snippets/permutations`
