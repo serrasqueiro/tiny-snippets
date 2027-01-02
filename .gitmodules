@@ -458,3 +458,6 @@
 [submodule "snippets/permutations"]
 	path = snippets/permutations
 	url = git@gist.github.com:f44dfc41cf54cb30ace23f9157a2a25c.git
+[submodule "snippets/secure-timing"]
+	path = snippets/secure-timing
+	url = git@gist.github.com:b4c7f61ee4d388c7744bff00883905ae.git
